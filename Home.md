@@ -6,4 +6,4 @@ This project is for someone who needs that random aspect in life. We are making 
 
 ## Generators
 
-[[SmashBrosMelee]]
+[[Super Smash Bros. Melee Game Generator]]
