@@ -14,6 +14,11 @@ v1.0-v1.1: generates one character.
 
 v1.2: generates one character for each character.
 
+## Team v1.3
+50/50 chance of No Teams or Teams.
+
+When it is teams, every combination of player team is possible.
+
 ## Time
 v1.0: Time goes from 1 minute to 99 minutes.
 
