@@ -10,6 +10,10 @@ Includes:
 * Choosing inside of a certain tier (e.g. A+ class characters)
 * Playing a ditto with a already chosen character.
 
+v1.0-v1.1: generates one character.
+
+v1.2: generates one character for each character.
+
 ## Time
 v1.0: Time goes from 1 minute to 99 minutes.
 
