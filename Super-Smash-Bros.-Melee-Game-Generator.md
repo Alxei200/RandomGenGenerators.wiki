@@ -11,17 +11,19 @@ Includes:
 * Playing a ditto with a already chosen character.
 
 ## Time
-Time goes from 1 minute to 99 minutes.
+v1.0: Time goes from 1 minute to 99 minutes.
+v1.1: Time goes from 1 minute to 99 minutes, with breaks (usually by 5)
 
 ## Stock
-Stock goes from 1 stock to 99 stocks.
+v1.0: Stock goes from 1 stock to 99 stocks.
+v1.1: Stock goes from 1 stock to 99 stocks, with breaks (usually by 5)
 
 ## Damage Ratio
 Damage ratio goes from 0.5 to 2.0.
 
 ## Stages
-Chooses all stages.
-> Maybe add choice similar to characters in later versions. (e.g. Big Blue or Mute City)
+v1.0-v1.1: Chooses all stages.
+v1.2: Chooses all stages, specific set, and competitive.
 
 ## Items
 Includes:
